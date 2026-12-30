@@ -1,0 +1,14 @@
+PairGait-93 and Rival Margin Analysis
+
+The reference implementation was developed in a project based on EventGait
+(https://github.com/QUEAHREN/EventGait) and OpenGait
+(https://github.com/ShiqiYu/OpenGait). The project code retains the
+Apache License, Version 2.0. The paired protocol, independent signal loaders,
+matched filters, extraction pipeline and analysis are adapted for this study.
+
+The implementation uses PyTorch and torchvision. The simulation control was
+computed using Super SloMo and v2e. Third-party libraries, datasets, and
+pretrained weights are not bundled here. Their own terms apply.
+
+The code license grants no access to participant data, biometric scores,
+or model weights. The blank application forms describe the access procedure.
