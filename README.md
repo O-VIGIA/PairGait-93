@@ -78,8 +78,8 @@ PairGait-93 pairs RGB crops with measured polarity events from the same walk. It
 **For approved academic research only.** Download the blank application [fillable PDF](docs/PairGait-93-Access.pdf) or [editable Word](docs/PairGait-93-Access.docx). Describe the study, the users and how you will protect the data. Send completed forms privately. Never post contact details, samples, individual scores or access links in issues or pull requests.
 
 <!-- ACCESS_START -->
-**Private application contact** · To be announced by the dataset team.  
-**Google Drive** · Restricted access. The request link will appear here.
+**Private application contact** · zhiyang1016@stu.xmu.edu.cn.  
+**Google Drive** · Restricted access. https://drive.google.com/drive/folders/1BJgcBIVWltE0ztSqxs_-s0DNncQtnZBY?usp=sharing.
 <!-- ACCESS_END -->
 
 Approval is required before access. A Google Drive request alone does not replace the application. See the [data card](docs/DATA.md) for file formats, processing, privacy and limitations.
